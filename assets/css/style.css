@@ -320,6 +320,7 @@ p {
 .bio {
   font-size: 1.1rem;
   line-height: 1.8;
+  text-align: justify;
   color: #000000;
   margin-bottom: 2rem;
 }
