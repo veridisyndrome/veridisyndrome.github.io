@@ -1,31 +1,59 @@
-<div class="section">
-  {% for item in site.data.education %}
-    <div class="education-item">
-      <div class="education-content">
-        <div class="education-header">
-          <h3 class="institution">{{ item.institution }}{% if item.country %}<span class="institution-country">, {{ item.country }}</span>{% endif %}</h3>
-          <span class="period">{{ item.period }}</span>
-        </div>
-        <p class="degree">
-          {{ item.degree }}{% if item.minor %}<span class="minor-inline">; Minor in {{ item.minor }}</span>{% endif %}
-        </p>
-        {% if item.advisor %}
-          {% if item.advisor_url %}
-            <p class="details">Advised by <a href="{{ item.advisor_url }}" target="_blank" rel="noopener noreferrer">Prof. {{ item.advisor }}</a></p>
-          {% else %}
-            <p class="details">Advised by Prof. {{ item.advisor }}</p>
-          {% endif %}
+{% for item in site.data.education %}
+  <article class="education-item">
+    <div>
+      <h2 class="education-title">
+        {% if item.institution_url %}
+          <a href="{{ item.institution_url | escape }}">{{ item.institution | escape }}<span class="profile-arrow" aria-hidden="true">&nbsp;↗</span></a>
+        {% else %}
+          {{ item.institution | escape }}
         {% endif %}
-        {% if item.coursework %}
-          <p class="details"><strong>Relevant coursework:</strong> {{ item.coursework }}</p>
-        {% endif %}
-        {% if item.thesis %}
-          <p class="details"><strong>Bachelor Project:</strong> {{ item.thesis }}</p>
-        {% endif %}
-        {% if item.gpa %}
-          <p class="details">{{ item.gpa }}</p>
-        {% endif %}
+      </h2>
+      <div class="education-degree">
+        {{ item.degree | escape }}{% if item.minor %} · Minor in {{ item.minor | escape }}{% endif %}
       </div>
+      {% if item.specializations %}
+        <p class="education-detail"><strong>Specializations</strong>&nbsp;· {{ item.specializations | escape }}</p>
+      {% endif %}
+      {% if item.focus %}
+        <p class="education-detail"><strong>Focus</strong>&nbsp;· {{ item.focus | escape }}</p>
+      {% endif %}
+      {% if item.thesis %}
+        <p class="education-detail">
+          <strong>Bachelor’s project</strong>&nbsp;·
+          {% if item.thesis_url %}
+            <a href="{{ item.thesis_url | relative_url | escape }}">{{ item.thesis | escape }}</a>
+          {% else %}
+            {{ item.thesis | escape }}
+          {% endif %}
+        </p>
+      {% endif %}
+      {% if item.advisor %}
+        <p class="education-detail">Advised by
+          {% if item.advisor_url %}<a href="{{ item.advisor_url | escape }}">Prof. {{ item.advisor | escape }}</a>{% else %}Prof. {{ item.advisor | escape }}{% endif %}
+        </p>
+      {% endif %}
+      {% if item.gpa %}<p class="education-detail">{{ item.gpa | escape }}</p>{% endif %}
     </div>
-  {% endfor %}
-</div>
+    <div class="education-meta">
+      <span>{{ item.period | escape }}</span>
+      {% if item.country %}<span>{{ item.country | escape }}</span>{% endif %}
+    </div>
+    {% if item.coursework %}
+      <details class="coursework">
+        <summary>Coursework</summary>
+        <div class="course-groups">
+          {% for group in item.coursework %}
+            <div class="course-group">
+              <h3>{{ group[0] | escape }}</h3>
+              <ul>
+                {% for course in group[1] %}
+                  <li><span class="course-code">{{ course[0] | split: '(' | first | escape }}</span> <span>{{ course[1] | escape }}</span></li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endfor %}
+        </div>
+      </details>
+    {% endif %}
+  </article>
+{% endfor %}

@@ -1,7 +1,11 @@
-<div class="section">
-  <ul class="awards-list">
-    {% for item in site.data.awards %}
-      <p class="award-item"><strong>{{ item.award }}</strong>, {{ item.organization }}, {{ item.year }}</p>
-    {% endfor %}
-  </ul>
-</div>
+<ul class="awards-list">
+  {% for item in site.data.awards %}
+    <li class="award-item">
+      <div>
+        <strong>{{ item.award | escape }}</strong>
+        <div class="award-organization">{{ item.organization | escape }}</div>
+      </div>
+      <time>{{ item.year }}</time>
+    </li>
+  {% endfor %}
+</ul>

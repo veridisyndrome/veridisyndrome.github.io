@@ -1,41 +1,39 @@
-<div class="section">
+<div class="experience-list">
   {% for item in site.data.experience %}
-    <div class="experience-item">
-      <div class="experience-header">
-        <div class="experience-left">
-          {% if item.company_url %}
-            <a class="company" href="{{ item.company_url }}" target="_blank" rel="noopener noreferrer">{{ item.company }}</a>
-          {% else %}
-            <span class="company">{{ item.company }}</span>
+    <article class="experience-item">
+      <div>
+        <h2 class="experience-title">
+          {{ item.company | escape }}
+          {% if item.lab %}
+            <span class="experience-lab">
+              {% if item.company_url %}
+                <a href="{{ item.company_url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.lab | escape }}<span class="profile-arrow" aria-hidden="true">&nbsp;↗</span></a>
+              {% else %}
+                {{ item.lab | escape }}
+              {% endif %}
+            </span>
           {% endif %}
-          {% if item.location %}
-            <span class="location">, {{ item.location }}</span>
-          {% endif %}
-        </div>
-        <div class="experience-period">{{ item.period }}</div>
+        </h2>
+        <div class="experience-role">{{ item.position | escape }}</div>
+        {% if item.description %}
+          <p class="experience-topic"><strong>Research topic</strong>&nbsp;· {{ item.description | escape }}</p>
+        {% endif %}
+        {% if item.mentors %}
+          <p class="experience-mentors">
+            Advised by
+            {% for mentor in item.mentors -%}
+              {%- unless forloop.first -%}
+                {%- if forloop.last %} and&nbsp;{% else %}, {% endif -%}
+              {%- endunless -%}
+              {% if mentor.url %}<a href="{{ mentor.url | escape }}" target="_blank" rel="noopener noreferrer">{{ mentor.name | escape }}</a>{% else %}{{ mentor.name | escape }}{% endif %}
+            {%- endfor %}
+          </p>
+        {% endif %}
       </div>
-      <div class="experience-role">
-        {{ item.position }}{% if item.team %}, {{ item.team }}{% endif %}
+      <div class="experience-meta">
+        <span>{{ item.period | escape }}</span>
+        {% if item.location %}<span>{{ item.location | escape }}</span>{% endif %}
       </div>
-      {% if item.mentors %}
-        <div class="experience-mentors">
-          Mentors:
-          {% assign msize = item.mentors | size %}
-          {% if msize == 2 %}
-            {% for m in item.mentors %}
-              {% if m.url %}<a href="{{ m.url }}" target="_blank" rel="noopener noreferrer">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}{% unless forloop.last %} and {% endunless %}
-            {% endfor %}
-          {% else %}
-            {% assign penultimate = msize | minus: 2 %}
-            {% for m in item.mentors %}
-              {% if m.url %}<a href="{{ m.url }}" target="_blank" rel="noopener noreferrer">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}{%- unless forloop.last -%}{% if forloop.index0 == penultimate -%}, and {% else -%}, {% endif -%}{%- endunless -%}
-            {% endfor %}
-          {% endif %}
-        </div>
-      {% endif %}
-      {% if item.description %}
-        <div class="details">{{ item.description }}</div>
-      {% endif %}
-    </div>
+    </article>
   {% endfor %}
 </div>

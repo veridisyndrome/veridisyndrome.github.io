@@ -1,28 +1,46 @@
+headline: Master’s student in Cognitive Science
 description: |
-  I am currently pursuing a Master's degree in Cognitive Science at [École Normale Supérieure](https://www.ens.psl.eu/).
-  I completed my Bachelor's degree in Communication Systems at [EPFL](https://www.epfl.ch/en/), with a strong focus on
-  theoretical computer science and machine learning. My academic interests lie at
-  the intersection of representation learning, computational modeling, and the
-  study of communication and behavior.
+  I’m a master’s student in Cognitive Science at École Normale Supérieure in Paris.
+  At LINGUAE (Institut Jean Nicod), I’m starting to work with
+  [Philippe Schlenker](https://sites.google.com/site/philippeschlenkerhome/home) and
+  [Emmanuel Chemla](http://www.emmanuel.chemla.free.fr/) on formal and computational approaches to animal communication.
+  I’m particularly interested in how vocalizations emerge,
+  how they vary across individuals and how animals learn them from one another.
 
-  I am currently a Research Engineer at [École Normale Supérieure](https://www.ens.psl.eu/)
-  in the [Neural Circuit dynamics & Behaviour Laboratory](https://sumbre-lab.github.io/). My research focuses on self-supervised representation learning
-  for bottlenose dolphin vocalizations, examining how pretraining and adaptation strategies affect representation quality and generalization across species.
-  This work includes the co-development of OpenWhistle (NeurIPS 2026, Spotlight), a large-scale longitudinal dataset and benchmark
-  comprising approximately 180,000 whistles and 114 hours of audio.
-  Current investigations address how acoustic tokenizer architecture, temporal resolution, and codebook structure shape discrete representations,
-  and whether merging pretrained and domain-adapted audio encoders improves representation transfer on bioacoustic benchmarks.
-  Current work focuses on developing multimodal architectures and training models to investigate the structure of dolphin communication,
-  relating vocalizations to their social and behavioural context through acoustic and visual observations.
+  My background is in theoretical computer science and machine learning. I study how
+  self-supervised models capture temporal structure in sound. I’m interested in how
+  model architecture and pretraining affect which patterns these models learn and
+  how well they generalize across species.
 
-  Previously, I have conducted research on efficient machine learning systems and
-  inference optimization. At [KAIST](https://fearless.systems/), [EPFL](https://rs3lab.epfl.ch/) and [Tsinghua University](https://nics-effalg.com/), I worked on processing-in-memory accelerators for efficient LLM inference,
-  deployment of vision-language models on mobile devices, and latent-space routing
-  for generative inference, studying efficiency–performance trade-offs under
-  constrained hardware settings.
+more: |
+  I co-developed OpenWhistle, the largest publicly available dataset of dolphin vocalizations.
+  It contains approximately 180,000 whistles recorded from a single pod over five years.
+  We released the recordings alongside expert annotations and a benchmark for whistle
+  detection and classification. By preserving the timing and overlap of whistles within
+  sequences, OpenWhistle allows researchers to study vocal exchanges and trace changes
+  in the pod’s repertoire over time.
 
-  More broadly, I am interested in cognition and linguistics, with a focus on how
-  structured representations emerge from complex signals and support communication
-  and behavior. I am particularly interested in computational approaches that use
-  representation learning to study language, vocal communication, and other
-  high-dimensional sensory data.
+  We’re building a multimodal dataset of synchronized hydrophone recordings and
+  underwater video with behavioral annotations. I’m investigating whether whistles
+  of the same type are produced in more similar behavioral contexts than whistles
+  of different types.
+
+  I’m collaborating with Ambre Salis on a study of house sparrow vocalizations.
+  I train language models directly on raw audio to analyze the structure of the calls.
+
+  What interests me in both projects is how acoustic variation relates to meaning.
+  I would like to use tools from formal semantics and pragmatics to explore what a signal
+  encodes and how its interpretation might change with context.
+  I also study how a tokenizer’s temporal resolution affects its ability to preserve
+  acoustic contrasts between vocalizations.
+
+  More broadly, I’m interested in how neural networks encode position and order in
+  sequences. I want to use group theory to characterize how these representations
+  change under transformations of the input and to prove which properties remain invariant.
+
+  I’m also interested in edge computing, specifically the deployment of
+  vision-language models on mobile devices. Running these models locally can keep
+  sensitive data on the device, enable offline use and avoid network delays in
+  real-time applications. We plan to extend our earlier benchmarks to newer models
+  and study how different optimization techniques affect the trade-offs between
+  accuracy, inference time, memory use and energy consumption.

@@ -3,9 +3,8 @@
 
 name: Pablo Robin Guerrero
 title: Pablo Robin Guerrero's Website
-position: Research Engineer
-department: Neural Circuit dynamics & Behaviour Laboratory
-department_url: "https://www.zebrain.biologie.ens.fr/"
+department: LINGUAE -  Institut Jean Nicod
+department_url: "https://sites.google.com/view/linguaeparis/home"
 institution: École Normale Supérieure
 institution_url: "https://www.ens.psl.eu/"
 email: pablorg4@pm.me
@@ -13,7 +12,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   This is the personal website of Pablo Robin Guerrero
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://veridisyndrome.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-office: "46 Rue d'Ulm, Paris, 75005, France"
+office: "29 Rue d'Ulm, Paris, 75005, France"
 cv: /assets/cv.pdf
 github_username:  veridisyndrome
 github_url: "https://github.com/veridisyndrome"

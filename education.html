@@ -1,0 +1,15 @@
+---
+layout: compact
+title: Education
+permalink: /education/
+nav_order: 4
+description: Degrees, coursework and awards at ENS, EPFL and Tsinghua University.
+---
+
+<div id="education">
+  {% include education.html %}
+  {% if site.data.awards %}
+    <h2>Awards &amp; honors</h2>
+    {% include awards.html %}
+  {% endif %}
+</div>

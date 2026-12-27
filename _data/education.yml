@@ -1,12 +1,56 @@
 - degree: M.Sc. in Cognitive Science
   institution: École Normale Supérieure
-  period: Sep. 2026 - Present
+  institution_url: https://www.ens.psl.eu/
+  period: Sep 2026 – Present
   country: Paris, France
+  specializations: Linguistics and Cognitive Modeling, Neurotheory & AI
   logo: /assets/images/ens_logo.png
+
 - degree: B.Sc. in Communication Systems
-  institution: École Polytechnique Fédérale de Lausanne (EPFL)
-  period: Sep. 2022 - Feb. 2026
-  coursework: Machine Learning, NLP, Algorithms, Data-intensive Systems, Internet Analytics, Software Construction, Computer Systems, Security & Privacy, Stochastic Models
+  institution: École Polytechnique Fédérale de Lausanne
+  institution_url: https://www.epfl.ch/en/
+  period: Sep 2022 – Feb 2026
+  country: Lausanne, Switzerland
+  focus: Theoretical Computer Science and Machine Learning
+  coursework:
+    Computer science:
+      CS-101: Advanced information, computation, communication I
+      CS-107: Introduction to programming
+      CS-108: Practice of object-oriented programming
+      CS-173: Digital system design
+      CS-202: Computer systems
+      CS-214: Software construction
+      CS-233: Introduction to machine learning
+      CS-250: Algorithms I
+      CS-300: Data-intensive systems
+      CS-311: The software enterprise - from ideas to products
+      CS-320: Computer language processing
+      CS-328: Numerical methods for visual computing and ML
+      CS-431: Introduction to natural language processing
+    Humanities:
+      HUM-122(b): "Global issues: communication"
+      HUM-266: Knowledge, awareness, beliefs II
+      HUM-318: Science, reason and faith I
+      HUM-365: Darwin, religion and science
+      HUM-382: Anthropology of belief
+    Communication systems:
+      COM-102: Advanced information, computation, communication II
+      COM-202: Signal processing
+      COM-300: Stochastic models in communication
+      COM-301: Computer security and privacy
+      COM-302: Principles of digital communications
+      COM-307: Research project in communication systems I
+      COM-308: Internet analytics
+    Mathematics & physics:
+      MATH-101(e): Analysis I
+      MATH-106(e): Analysis II
+      MATH-111(e): Linear algebra
+      MATH-203(c): Analysis III
+      MATH-207(d): Analysis IV
+      MATH-232: Probability and statistics
+      MATH-310: Algebra
+      PHYS-101(c): "General physics: mechanics"
+      PHYS-114: "General physics: electromagnetism"
   thesis: "Efficient Deployment of Vision-Language Models on Mobile Devices: A Case Study on OnePlus 13R"
-  country: Switzerland
+  thesis_url: /assets/papers/2507.08505v2.pdf
   logo: /assets/images/epfl_logo.png

@@ -1,6 +1,6 @@
 - title: "OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations"
   authors: ["F. Mustun", "C. Semenzin", "R. Dessì", "P. Robin Guerrero", "P. Orhan", "A. Emanuelli", "E. Rossi", "Y. Lakretz", "G. de Polavieja", "G. Sumbre"]
-  venue: "NeurIPS 2026, E&D Track (Spotlight)"
+  venue: "NeurIPS 2026 Spotlight"
   year: 2026
   links:
     pdf: "https://arxiv.org/pdf/2609.34839"

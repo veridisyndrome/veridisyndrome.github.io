@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.url == "/" %}{{ page.title | escape }} · {% endunless %}{{ site.name | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="portfolio">
+    <header>
+      <div class="identity">
+        <h1 class="profile-name"><a href="{{ '/' | relative_url }}">{{ site.name | escape }}</a></h1>
+        {% include profile-details.html %}
+      </div>
+      <img src="{{ site.profile_image | relative_url }}" alt="{{ site.name }}">
+    </header>
+    <nav aria-label="Profile">
+      {% assign sections = site.pages | where_exp: "item", "item.nav_order" | sort: "nav_order" %}
+      {% for section in sections %}
+        <a href="{{ section.url | relative_url }}"{% if page.url == section.url %} aria-current="page"{% endif %}>{{ section.title | escape }}</a>
+      {% endfor %}
+    </nav>
+    <main id="content" tabindex="-1" aria-label="{{ page.title | escape }}">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

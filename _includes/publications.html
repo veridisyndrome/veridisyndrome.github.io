@@ -1,7 +1,7 @@
 {% for pub in site.data.publications %}
 <div class="publication">
-  <div class="publication-title">
-    {{ pub.title }}
+  <h2 class="publication-title">
+    {{ pub.title | escape }}
     <span class="artifact-icons">
       {%- assign has_available = false -%}
       {%- if pub.badges and pub.badges.available -%}{% assign has_available = true %}{%- endif -%}
@@ -30,23 +30,24 @@
         <img class="artifact-icon-img" src="{{ reproducible_src | relative_url }}" alt="Results Reproduced" title="Results Reproduced" />
       {%- endif -%}
     </span>
-  </div>
+  </h2>
   <div class="publication-authors">
-    {% for author in pub.authors %}
-      {% if author == site.name or author == "Pablo Robin Guerrero" or author == "Pablo Robin Guerrero*" or author == "P. Robin Guerrero" %}
-        <strong>{{ author }}</strong>
-      {% else %}
-        {{ author }}
-      {% endif %}
-      {% unless forloop.last %}, {% endunless %}
-    {% endfor %}
+    {%- for author in pub.authors -%}
+      {%- unless forloop.first %}, {% endunless -%}
+      {%- if author contains site.name or author == "P. Robin Guerrero" -%}
+        <strong>{{ author | strip | escape }}</strong>
+      {%- else -%}
+        {{ author | strip | escape }}
+      {%- endif -%}
+    {%- endfor -%}
   </div>
   <div class="publication-meta">
-    <div class="publication-venue">{{ pub.venue }}{% if pub.year %}, {{ pub.year }}{% endif %}</div>
+    {% assign year = pub.year | append: "" %}
+    <div class="publication-venue">{{ pub.venue | escape }}{% unless pub.venue contains year %}, {{ year }}{% endunless %}</div>
     <div class="publication-links">
       {% if pub.links %}
         {%- if pub.links.pdf -%}
-          <a href="{{ pub.links.pdf }}" class="publication-link" title="PDF" aria-label="PDF">
+          <a href="{{ pub.links.pdf | relative_url | escape }}" class="publication-link" aria-label="PDF of {{ pub.title | escape }}">
             <span class="link-label">[pdf]</span>
           </a>
         {%- endif -%}
@@ -70,7 +71,7 @@
       <details class="publication-bib">
         <summary class="publication-bib-toggle">[bib]</summary>
         <div class="publication-bibtex-wrap">
-          <pre class="publication-bibtex">{{ pub.bibtex | strip }}</pre>
+          <pre class="publication-bibtex">{{ pub.bibtex | strip | escape }}</pre>
         </div>
       </details>
     {% endif %}

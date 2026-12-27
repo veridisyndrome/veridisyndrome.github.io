@@ -1,9 +1,24 @@
+- position: Research Intern
+  company: École Normale Supérieure
+  lab: LINGUAE, Institut Jean Nicod
+  company_url: "https://sites.google.com/view/linguaeparis/home"
+  company_icon: /assets/images/ens_logo.png
+  location: Paris, France
+  period: Jan 2027 – Present
+  description: "Formal and Computational Approaches to Animal Communication"
+  mentors:
+    - name: "Prof. Philippe Schlenker"
+      url: "https://sites.google.com/site/philippeschlenkerhome/home"
+    - name: "Prof. Emmanuel Chemla"
+      url: "http://www.emmanuel.chemla.free.fr/"
+
 - position: Research Engineer
-  company: École Normale Supérieure, Neural Circuit & Behaviour Laboratory
+  company: École Normale Supérieure
+  lab: Neural Circuit & Behaviour Laboratory
   company_url: "https://sumbre-lab.github.io/"
   company_icon: /assets/images/ens_logo.png
   location: Paris, France
-  period: January 2026 - Present
+  period: Jan 2026 – Jan 2027
   description: "Self-Supervised Representation Learning and Structure Discovery in Bottlenose Dolphin Communication"
   mentors:
     - name: "Prof. Germán Sumbre"
@@ -11,12 +26,13 @@
     - name: "Dr. Faadil Mustun"
       url: "https://fmustun.github.io/"
 
-- position: Research Intern, Efficient Deep Learning Algorithm Team
-  company: Tsinghua University, NICS Lab
+- position: Research Intern
+  company: Tsinghua University
+  lab: NICS Lab, Efficient Deep Learning Algorithm Team
   company_url: "https://nicsefc.ee.tsinghua.edu.cn/"
   company_icon: /assets/images/nics_logo.png
   location: Beijing, China
-  period: July 2025 - September 2025
+  period: Jul 2025 – Sep 2025
   description: "Model-Level Optimization for Efficient Generative Inference via Latent-Space Routing"
   mentors:
     - name: "Prof. Yu Wang"
@@ -25,11 +41,12 @@
       url: "https://nicsefc.ee.tsinghua.edu.cn/people/XuefeiNing"
 
 - position: Research Intern
-  company: EPFL, RS3Lab
+  company: École Polytechnique Fédérale de Lausanne
+  lab: RS3Lab
   company_url: "https://rs3lab.github.io/"
   company_icon: /assets/images/epfl_logo.png
   location: Lausanne, Switzerland
-  period: January 2025 - July 2025
+  period: Jan 2025 – Jul 2025
   description: "Efficient Deployment of Vision-Language Models on Mobile Devices"
   mentors:
     - name: "Prof. Sanidhya Kashyap"
@@ -38,11 +55,12 @@
       url: "https://panjason.github.io/"
 
 - position: Research Intern
-  company: KAIST, Concurrency & Parallelism Laboratory
+  company: Korea Advanced Institute of Science and Technology
+  lab: Concurrency & Parallelism Laboratory
   company_url: "https://fearless.systems/"
   company_icon: /assets/images/kaist_logo.png
   location: Daejeon, South Korea
-  period: June 2024 - August 2024
+  period: Jun 2024 – Aug 2024
   description: "PIM-based AI Accelerator and Software Stack for Efficient LLM Inference"
   mentors:
     - name: "Prof. Jeehoon Kang"

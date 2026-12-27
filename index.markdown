@@ -1,42 +1,34 @@
 ---
-layout: default
-title: Pablo Robin Guerrero
+layout: compact
+title: Overview
+nav_order: 1
+description: Pablo Robin Guerrero studies animal communication and behavior using computational linguistics and representation learning at École Normale Supérieure.
 ---
 
-{% if site.data.news %}
-## News
-{% include news.html %}
-{% endif %}
-
-{% if site.data.bio.description %}
-<div class="section">
-  <div class="bio">
-    {{ site.data.bio.description | markdownify }}
+<div id="overview">
+  <div class="updates" id="news">
+    <h2>News</h2>
+    {% include news.html %}
   </div>
+  <div class="research">
+    <h2>Research</h2>
+    {{ site.data.bio.description | markdownify }}
+    <details>
+      <summary>More about my research</summary>
+      {{ site.data.bio.more | markdownify }}
+    </details>
+  </div>
+  <aside id="collaborators">
+    <h2>Collaborators</h2>
+    <ul class="people">
+      {% for person in site.data.collaborators %}
+        <li>
+          <a href="{{ person.url | escape }}">{{ person.name | escape }}</a><span class="profile-arrow" aria-hidden="true">&nbsp;↗</span>
+          {% if person.affiliation %}
+            <div class="affiliation">{{ person.affiliation | escape }}</div>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </aside>
 </div>
-{% endif %}
-
-{% if site.data.publications %}
-## Publications
-{% include publications.html %}
-{% endif %}
-
-{% if site.data.education %}
-## Education
-{% include education.html %}
-{% endif %}
-
-{% if site.data.experience %}
-## Work Experience
-{% include experience.html %}
-{% endif %}
-
-{% if site.data.teaching %}
-## Teaching
-{% include teaching.html %}
-{% endif %}
-
-{% if site.data.awards %}
-## Awards & Honors
-{% include awards.html %}
-{% endif %}
